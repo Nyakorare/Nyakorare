@@ -41,6 +41,7 @@ Design:
 [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/@ItsNotMe_Glenn)
 [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@Nyakorare) 
 ## Email contact:
+- galbag12004@gmail.com
 - g1galba042804@gmail.com
 - glenn.galbadores@tup.edu.ph
 - gamerboy282004@yahoo.com
