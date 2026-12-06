@@ -43,7 +43,6 @@ Design:
 ## Email contact:
 - galbag12004@gmail.com
 - g1galba042804@gmail.com
-- glenn.galbadores@tup.edu.ph
 - gamerboy282004@yahoo.com
 
 ## 💰 You can help me by Donating
